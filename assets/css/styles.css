@@ -1,0 +1,75 @@
+/* Fondo general tipo cielo/verano */
+body {
+    background: linear-gradient(to bottom, #87ceeb, #e0f7fa);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+    background: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    color: #0077b6 !important;
+    font-weight: bold;
+}
+
+.navbar-text {
+    color: #555 !important;
+}
+
+/* CONTENEDOR CENTRAL */
+.main-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* TARJETA PRINCIPAL */
+.app-card {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* TÍTULO */
+h1 {
+    color: #0077b6;
+    margin-bottom: 20px;
+}
+
+/* CANVAS */
+canvas {
+    border-radius: 15px;
+    border: 2px solid #90e0ef;
+    background: radial-gradient(circle, #caf0f8, #ade8f4);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* STATS */
+#stats {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #333;
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.7);
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    font-size: 0.9rem;
+    color: #555;
+}
